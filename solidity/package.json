@@ -12,13 +12,13 @@
   "devDependencies": {
     "@nomiclabs/hardhat-ethers": "2.0.4",
     "@nomiclabs/hardhat-etherscan": "^3.1.0",
-    "@nomiclabs/hardhat-waffle": "2.0.2",
-    "@openzeppelin/contracts": "4.4.2",
+    "@nomiclabs/hardhat-waffle": "2.0.6",
+    "@openzeppelin/contracts": "4.9.6",
     "chai": "4.3.6",
-    "ethereum-waffle": "3.4.0",
-    "ethers": "5.5.3",
-    "hardhat": "2.8.3",
-    "mocha": "9.2.0",
-    "solidity-coverage": "0.7.18"
+    "ethereum-waffle": "4.0.10",
+    "ethers": "5.8.0",
+    "hardhat": "2.28.6",
+    "mocha": "11.7.5",
+    "solidity-coverage": "0.8.17"
   }
 }
